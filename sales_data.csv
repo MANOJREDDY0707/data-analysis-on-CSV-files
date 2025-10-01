@@ -1,0 +1,11 @@
+Date,Region,Category,Product,Sales,Quantity
+2025-01-01,North,Electronics,Laptop,1200,2
+2025-01-02,South,Furniture,Chair,150,5
+2025-01-03,East,Electronics,Smartphone,800,3
+2025-01-04,West,Furniture,Table,300,2
+2025-01-05,North,Clothing,T-Shirt,25,10
+2025-01-06,South,Clothing,Jacket,60,4
+2025-01-07,East,Electronics,Tablet,400,1
+2025-01-08,West,Furniture,Sofa,700,1
+2025-01-09,North,Clothing,Jeans,40,6
+2025-01-10,South,Electronics,Headphones,100,4
